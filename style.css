@@ -1,0 +1,57 @@
+
+.calcHolder {
+    max-width: 800px;
+    margin: 10vh auto 0 auto;
+   
+}
+
+input {
+    width: 99%;
+    height: 60px;
+    text-align: right;
+    font-size: 45px;
+}
+
+#calcDisplay {
+    text-align: right;
+    max-width: 800px;
+    height: 100px;
+    line-height: 70px;
+    padding: 16px 8px;
+}
+
+.buttons {
+    display: grid;
+    border-bottom: 1px solid #1e99ca;
+    border-left: 1px solid #1e99ca;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.buttons > div {
+    border-top: 1px solid #1e99ca;;
+    border-right: 1px solid#1e99ca;
+}
+
+.button {
+    border: 0.5px solid #999;
+    line-height: 100px;
+    text-align: center;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+#equal {
+    background-color: rgb(85, 85, 255);
+    color: rgb(109, 26, 26);
+}
+
+.button:hover {
+    background-color: #323330;
+    color: rgb(125, 29, 29);
+    transition: 0.5s ease-in-out;
+}
+button{
+    background-color: rgb(146, 145, 211);
+    height: 70px;
+    font-size: 35px;
+}
